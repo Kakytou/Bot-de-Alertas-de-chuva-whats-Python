@@ -21,7 +21,7 @@ def verificar_chuva():
                 return True
         return False
     
-    horaAtual = datetime.datetime.now().strftime("%d/%m/%Y %H/%M")
+    horaAtual = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")
     if VaiChover():
         pywhatkit.sendwhatmsg_instantly(telefone, f"Previsão {horaAtual}: IRÁ chover nas próximas 8 horas, prepare o guarda chuva.", 15, True, 5)
     else:
